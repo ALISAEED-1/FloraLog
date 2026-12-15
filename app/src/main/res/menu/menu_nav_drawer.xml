@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/menu_dashboard" />
+        <item
+            android:id="@+id/nav_my_plants"
+            android:icon="@drawable/ic_leaf"
+            android:title="@string/menu_my_plants" />
+        <item
+            android:id="@+id/nav_care_history"
+            android:icon="@drawable/ic_calendar"
+            android:title="@string/menu_care_history" />
+        <item
+            android:id="@+id/nav_add_plant"
+            android:icon="@drawable/ic_add"
+            android:title="@string/menu_add_plant" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_person"
+            android:title="@string/menu_profile" />
+    </group>
+
+    <item android:title="@string/section_connected_tools">
+        <menu>
+            <item
+                android:id="@+id/nav_cloud_sync"
+                android:icon="@drawable/ic_cloud_sync"
+                android:title="@string/menu_cloud_sync" />
+            <item
+                android:id="@+id/nav_api_lookup"
+                android:icon="@drawable/ic_public"
+                android:title="@string/menu_api_lookup" />
+            <item
+                android:id="@+id/nav_web_guide"
+                android:icon="@drawable/ic_web"
+                android:title="@string/menu_web_guide" />
+            <item
+                android:id="@+id/nav_ocr_scanner"
+                android:icon="@drawable/ic_scanner"
+                android:title="@string/menu_ocr_scanner" />
+            <item
+                android:id="@+id/nav_send_alert"
+                android:icon="@drawable/ic_notifications"
+                android:title="@string/menu_send_alert" />
+        </menu>
+    </item>
+
+    <item android:title="@string/profile_preferences">
+        <menu>
+            <item
+                android:id="@+id/nav_toggle_theme"
+                android:icon="@drawable/ic_dark_mode"
+                android:title="@string/menu_toggle_theme" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/menu_logout" />
+        </menu>
+    </item>
+</menu>

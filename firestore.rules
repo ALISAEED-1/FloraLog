@@ -1,0 +1,119 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net: Default-deny all paths unless explicitly matched below
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Hardened Global Helpers
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidPlant(data, userId) {
+      return data.userId is string && data.userId == userId && data.userId.size() <= 128 &&
+             data.localId is int && data.localId >= 0 &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 100 &&
+             data.species is string && data.species.size() <= 120 &&
+             data.location is string && data.location.size() <= 100 &&
+             data.sunlight is string && data.sunlight.size() <= 80 &&
+             data.wateringDays is int && data.wateringDays >= 1 && data.wateringDays <= 365 &&
+             data.lastWateredDaysAgo is int && data.lastWateredDaysAgo >= 0 && data.lastWateredDaysAgo <= 365 &&
+             data.notes is string && data.notes.size() <= 500 &&
+             data.favorite is bool &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidCareLog(data, userId) {
+      return data.userId is string && data.userId == userId && data.userId.size() <= 128 &&
+             data.localId is int && data.localId >= 0 &&
+             data.plantName is string && data.plantName.size() >= 1 && data.plantName.size() <= 100 &&
+             data.actionType is string && data.actionType.size() >= 1 && data.actionType.size() <= 60 &&
+             data.note is string && data.note.size() <= 500 &&
+             data.timestampText is string && data.timestampText.size() >= 1 && data.timestampText.size() <= 60 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /users/{userId}/plants/{plantId} {
+      allow get: if isOwner(userId) && isValidId(plantId);
+      allow list: if isOwner(userId);
+
+      allow create: if isOwner(userId) &&
+                       isValidId(plantId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'localId', 'name', 'species', 'location',
+                         'sunlight', 'wateringDays', 'lastWateredDaysAgo',
+                         'notes', 'favorite', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'localId', 'name', 'species', 'location',
+                         'sunlight', 'wateringDays', 'lastWateredDaysAgo',
+                         'notes', 'favorite', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidPlant(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(plantId) &&
+                       isValidPlant(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'localId', 'name', 'species', 'location', 'sunlight',
+                         'wateringDays', 'lastWateredDaysAgo', 'notes',
+                         'favorite', 'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(plantId);
+    }
+
+    match /users/{userId}/care_logs/{logId} {
+      allow get: if isOwner(userId) && isValidId(logId);
+      allow list: if isOwner(userId);
+
+      allow create: if isOwner(userId) &&
+                       isValidId(logId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'localId', 'plantName', 'actionType',
+                         'note', 'timestampText', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'localId', 'plantName', 'actionType',
+                         'note', 'timestampText', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCareLog(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(logId) &&
+                       isValidCareLog(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'localId', 'plantName', 'actionType', 'note',
+                         'timestampText', 'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(logId);
+    }
+  }
+}

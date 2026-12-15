@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FloraLog</string>
+    <string name="app_tagline">Your Botanical Care &amp; Micro-Garden Journal</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Preparing your conservatory…</string>
+
+    <!-- Authentication (Assignment 2) -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to tend your plant collection and watering logs.</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_forgot_password">Forgot Password?</string>
+    <string name="btn_demo_fill">Fill Demo Account</string>
+    <string name="label_no_account">New to FloraLog?</string>
+    <string name="label_have_account">Already have an account?</string>
+    <string name="register_title">Join FloraLog</string>
+    <string name="register_subtitle">Create your personal garden profile stored locally on your device.</string>
+    <string name="forgot_title">Recover Password</string>
+    <string name="forgot_subtitle">Enter your registered email to generate a simulated recovery code.</string>
+    <string name="btn_send_recovery">Send Recovery Code</string>
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_subtitle">Choose a new password for %1$s.</string>
+    <string name="btn_update_password">Update Password</string>
+    <string name="recovery_code_banner">Simulated recovery code verified: 482910</string>
+
+    <!-- Validation & Auth Messages -->
+    <string name="err_name_required">Please enter your full name.</string>
+    <string name="err_email_required">Please enter your email address.</string>
+    <string name="err_email_invalid">Please enter a valid email address.</string>
+    <string name="err_password_required">Please enter your password.</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_password_mismatch">Passwords do not match.</string>
+    <string name="err_invalid_credentials">Invalid email or password. Try the demo account or register.</string>
+    <string name="err_email_exists">An account with this email already exists.</string>
+    <string name="err_email_not_found">No local account found for this email. You can still reset or register.</string>
+    <string name="msg_registration_success">Account created! Welcome to FloraLog.</string>
+    <string name="msg_password_reset_success">Password updated successfully. Please sign in.</string>
+    <string name="msg_logged_out">You have been signed out.</string>
+
+    <!-- Dashboard (Assignment 2 GridLayout + Assignment 3 Drawer) -->
+    <string name="dashboard_title">FloraLog</string>
+    <string name="dashboard_greeting">Hello, %1$s</string>
+    <string name="dashboard_hero_caption">Conservatory Overview</string>
+    <string name="dashboard_modules_heading">Garden Modules</string>
+    <string name="dashboard_urgent_heading">Needs Watering Soon</string>
+    <string name="dashboard_all_watered">All plants are happily hydrated today!</string>
+    <string name="stat_total_plants">Plants</string>
+    <string name="stat_due_water">Due Now</string>
+    <string name="stat_care_logs">Care Logs</string>
+
+    <!-- Module Cards -->
+    <string name="module_my_plants">My Plants</string>
+    <string name="module_my_plants_sub">Browse &amp; Track</string>
+    <string name="module_care_schedule">Care History</string>
+    <string name="module_care_schedule_sub">Watering Logs</string>
+    <string name="module_add_plant">Add Plant</string>
+    <string name="module_add_plant_sub">Log New Species</string>
+    <string name="module_profile">My Profile</string>
+    <string name="module_profile_sub">Account &amp; Theme</string>
+
+    <!-- Plant Catalog & Tabs (Assignment 3) -->
+    <string name="catalog_title">My Plants</string>
+    <string name="tab_all_plants">All</string>
+    <string name="tab_needs_water">Needs Water</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="empty_plants_all">No plants match your filter. Tap + to add one!</string>
+    <string name="empty_plants_water">Great work! No plants need water right now.</string>
+    <string name="empty_plants_favorites">No favorite plants yet. Open a plant menu to star it.</string>
+    <string name="status_needs_water">Needs Water</string>
+    <string name="status_due_today">Water Today</string>
+    <string name="status_healthy_days">Healthy • %1$dd left</string>
+    <string name="hint_long_press">Tip: Tap ⋮ for Popup Menu or long-press a card for Context Menu.</string>
+
+    <!-- Plant Form Dialog -->
+    <string name="dialog_add_plant_title">Add New Plant</string>
+    <string name="dialog_edit_plant_title">Edit Plant</string>
+    <string name="hint_plant_name">Plant Nickname (e.g., Monstera)</string>
+    <string name="hint_plant_species">Botanical Species</string>
+    <string name="hint_plant_location">Room / Location (e.g., Living Room)</string>
+    <string name="hint_plant_sunlight">Sunlight (e.g., Bright Indirect)</string>
+    <string name="hint_watering_days">Water Every (Days)</string>
+    <string name="hint_plant_notes">Care Notes</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="msg_plant_added">Added %1$s to your conservatory.</string>
+    <string name="msg_plant_updated">Updated %1$s.</string>
+    <string name="msg_plant_deleted">Removed %1$s.</string>
+    <string name="msg_plant_watered">Watered %1$s and logged to Care History!</string>
+    <string name="msg_all_watered">Watered %1$d due plants!</string>
+    <string name="msg_favorite_added">Added %1$s to Favorites.</string>
+    <string name="msg_favorite_removed">Removed %1$s from Favorites.</string>
+
+    <!-- Care Schedule / History (Assignment 3 ListView + Context Menu) -->
+    <string name="care_schedule_title">Care History</string>
+    <string name="care_schedule_subtitle">Long-press any log entry to edit or delete (Context Menu)</string>
+    <string name="empty_care_logs">No care activities logged yet. Water a plant or tap + to add a care note.</string>
+    <string name="dialog_add_log_title">Log Care Action</string>
+    <string name="dialog_edit_log_title">Edit Care Note</string>
+    <string name="hint_log_plant_name">Plant Name</string>
+    <string name="hint_log_action">Action (Watered, Misted, Fertilized)</string>
+    <string name="hint_log_note">Care Observation Note</string>
+    <string name="msg_log_deleted">Care log entry deleted.</string>
+    <string name="msg_log_saved">Care log saved to SQLite.</string>
+
+    <!-- Profile (Assignment 2) -->
+    <string name="profile_title">My Profile</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_garden_stats">Garden Summary</string>
+    <string name="profile_preferences">Preferences</string>
+    <string name="profile_dark_mode">Night Mode Theme</string>
+    <string name="profile_dark_mode_desc">Switch between light parchment and dark conservatory colors</string>
+    <string name="btn_edit_profile">Edit Display Name</string>
+    <string name="btn_logout">Logout</string>
+    <string name="dialog_edit_name_title">Update Display Name</string>
+
+    <!-- Menus (Options, Context, Popup, Navigation Drawer) -->
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_my_plants">My Plants</string>
+    <string name="menu_care_history">Care History</string>
+    <string name="menu_add_plant">Add Plant</string>
+    <string name="menu_profile">My Profile</string>
+    <string name="menu_toggle_theme">Toggle Night Mode</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="menu_search">Search Plants</string>
+    <string name="menu_sort_name">Sort by Name (A–Z)</string>
+    <string name="menu_sort_urgent">Sort by Water Urgency</string>
+    <string name="menu_water_all">Water All Due Plants</string>
+
+    <string name="action_water_now">Mark as Watered</string>
+    <string name="action_toggle_favorite">Toggle Favorite</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_share">Share Care Card</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">FloraLog botanical leaf and droplet logo</string>
+    <string name="cd_hero_banner">Sunlit botanical conservatory shelf illustration</string>
+    <string name="cd_user_avatar">Gardener ceramic watering can avatar</string>
+    <string name="cd_plant_icon">Plant category icon</string>
+    <string name="cd_favorite_icon">Favorite plant indicator</string>
+    <string name="cd_more_options">More plant options</string>
+    <string name="cd_add_plant">Add new plant</string>
+    <string name="cd_add_log">Add new care log</string>
+    <string name="cd_ocr_preview">Selected plant nursery label preview</string>
+
+    <!-- Assignment 4: Connected Tools, ContentProvider + Cloud Sync, REST API, WebView, Alerts & OCR -->
+    <string name="section_connected_tools">Connected &amp; Smart Tools</string>
+    <string name="menu_cloud_sync">Cloud Sync</string>
+    <string name="menu_api_lookup">Species REST API</string>
+    <string name="menu_web_guide">Botanical Browser</string>
+    <string name="menu_ocr_scanner">OCR Tag Scanner</string>
+    <string name="menu_send_alert">Send Watering Alert</string>
+
+    <string name="module_cloud_sync_sub">Provider &amp; Firestore</string>
+    <string name="module_api_lookup_sub">Retrofit Web Service</string>
+    <string name="module_web_guide_sub">WebView Mini-Browser</string>
+    <string name="module_ocr_scanner_sub">ML Kit Text Scan</string>
+
+    <!-- Cloud Sync & Internal ContentProvider -->
+    <string name="sync_title">Offline Provider &amp; Cloud Sync</string>
+    <string name="sync_local_heading">Offline Storage (ContentProvider + SQLite + Prefs)</string>
+    <string name="sync_cloud_heading">Cloud Backup (Firebase Firestore)</string>
+    <string name="sync_sign_in_prompt">Not signed in to Google Cloud Sync yet. Sign in with Google to back up and restore your conservatory across devices.</string>
+    <string name="btn_google_sign_in">Sign in with Google</string>
+    <string name="btn_push_cloud">Push to Cloud</string>
+    <string name="btn_pull_cloud">Pull from Cloud</string>
+    <string name="btn_disconnect_google">Disconnect Google Account</string>
+
+    <!-- Botanical REST API Lookup -->
+    <string name="api_lookup_title">Botanical Species REST API</string>
+    <string name="api_lookup_subtitle">Query the live Wikimedia Botanical REST API via Retrofit &amp; OkHttp (testable with FloraLog_Postman_Collection.json).</string>
+    <string name="hint_species_query">Plant or botanical name (e.g., Monstera deliciosa)</string>
+    <string name="btn_fetch_api">Fetch Species</string>
+    <string name="btn_import_to_garden">Import to Garden</string>
+    <string name="btn_open_web_article">Open in Browser</string>
+    <string name="api_json_heading">REST Response Inspector</string>
+
+    <!-- WebView Mini-Browser -->
+    <string name="webview_title">Botanical Mini-Browser</string>
+    <string name="hint_browser_url">Enter URL or search term</string>
+    <string name="btn_go">Go</string>
+    <string name="chip_offline_guide">Offline Handbook</string>
+    <string name="chip_wiki_botany">Botany Wiki</string>
+    <string name="chip_wiki_houseplants">Houseplants</string>
+    <string name="btn_browser_back">Back</string>
+    <string name="btn_browser_forward">Forward</string>
+    <string name="btn_browser_reload">Reload</string>
+
+    <!-- In-App Instant Alerts & Notification Broadcast -->
+    <string name="notification_channel_name">FloraLog Care Alerts</string>
+    <string name="notification_channel_desc">Instant plant watering reminders and conservatory broadcasts</string>
+    <string name="msg_alert_sent">Watering alert broadcast to notification tray!</string>
+    <string name="msg_notification_denied">Notification permission denied. Enable it in Settings to see tray alerts.</string>
+
+    <!-- ML Kit OCR Label Scanner -->
+    <string name="ocr_title">ML Kit Plant Label OCR</string>
+    <string name="ocr_subtitle">Extract plant names, sunlight, and watering schedules from nursery tags using on-device Google ML Kit OCR.</string>
+    <string name="btn_pick_plant_photo">Pick Label Photo</string>
+    <string name="btn_scan_sample_tag">Scan Sample Tag</string>
+    <string name="hint_ocr_extracted">Recognized nursery label text</string>
+    <string name="btn_save_ocr_plant">Save Extracted Plant</string>
+</resources>

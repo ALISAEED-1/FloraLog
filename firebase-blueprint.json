@@ -1,0 +1,140 @@
+{
+  "entities": {
+    "CloudPlant": {
+      "title": "CloudPlant",
+      "description": "A user-owned plant record synchronized from FloraLog local SQLite/ContentProvider to Firestore.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owning gardener."
+        },
+        "localId": {
+          "type": "integer",
+          "description": "Local SQLite row ID for bidirectional merge."
+        },
+        "name": {
+          "type": "string",
+          "description": "Common nickname of the plant."
+        },
+        "species": {
+          "type": "string",
+          "description": "Botanical species name."
+        },
+        "location": {
+          "type": "string",
+          "description": "Room or garden placement."
+        },
+        "sunlight": {
+          "type": "string",
+          "description": "Sunlight requirement description."
+        },
+        "wateringDays": {
+          "type": "integer",
+          "description": "Watering interval in days."
+        },
+        "lastWateredDaysAgo": {
+          "type": "integer",
+          "description": "Days elapsed since last watering."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Care notes and observations."
+        },
+        "favorite": {
+          "type": "boolean",
+          "description": "Whether the plant is marked as a favorite."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on update."
+        }
+      },
+      "required": [
+        "userId",
+        "localId",
+        "name",
+        "species",
+        "location",
+        "sunlight",
+        "wateringDays",
+        "lastWateredDaysAgo",
+        "notes",
+        "favorite",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudCareLog": {
+      "title": "CloudCareLog",
+      "description": "A user-owned plant care log entry synchronized to Firestore.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owning gardener."
+        },
+        "localId": {
+          "type": "integer",
+          "description": "Local SQLite row ID."
+        },
+        "plantName": {
+          "type": "string",
+          "description": "Name of the tended plant."
+        },
+        "actionType": {
+          "type": "string",
+          "description": "Type of care performed (Watered, Misted, Fertilized, etc.)."
+        },
+        "note": {
+          "type": "string",
+          "description": "Observation note."
+        },
+        "timestampText": {
+          "type": "string",
+          "description": "Human-readable display timestamp."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on update."
+        }
+      },
+      "required": [
+        "userId",
+        "localId",
+        "plantName",
+        "actionType",
+        "note",
+        "timestampText",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/plants/{plantId}": {
+      "schema": {
+        "$ref": "#/entities/CloudPlant"
+      },
+      "description": "Per-user synced plant collection isolated strictly to request.auth.uid == userId."
+    },
+    "/users/{userId}/care_logs/{logId}": {
+      "schema": {
+        "$ref": "#/entities/CloudCareLog"
+      },
+      "description": "Per-user synced care history collection isolated strictly to request.auth.uid == userId."
+    }
+  }
+}

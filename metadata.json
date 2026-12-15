@@ -1,0 +1,6 @@
+{
+  "name": "FloraLog",
+  "description": "Personal plant care and micro-garden companion built with Java, XML, SQLite, adapters, menus, tabs, and navigation drawer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

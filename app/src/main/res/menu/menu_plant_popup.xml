@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_water"
+        android:title="@string/action_water_now" />
+    <item
+        android:id="@+id/popup_favorite"
+        android:title="@string/action_toggle_favorite" />
+    <item
+        android:id="@+id/popup_edit"
+        android:title="@string/action_edit" />
+    <item
+        android:id="@+id/popup_share"
+        android:title="@string/action_share" />
+    <item
+        android:id="@+id/popup_delete"
+        android:title="@string/action_delete" />
+</menu>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Botanical Conservatory Palette (Light Mode) -->
+    <color name="flora_primary">#2D5A3D</color>
+    <color name="flora_primary_dark">#1B432B</color>
+    <color name="flora_on_primary">#FFFFFF</color>
+    <color name="flora_primary_container">#D8EFE0</color>
+    <color name="flora_on_primary_container">#102B1A</color>
+
+    <!-- Warm Terracotta Clay Secondary Accent -->
+    <color name="flora_secondary">#B85D3B</color>
+    <color name="flora_on_secondary">#FFFFFF</color>
+    <color name="flora_secondary_container">#FCE2D8</color>
+    <color name="flora_on_secondary_container">#44190A</color>
+
+    <!-- Golden Sunlight Tertiary Accent -->
+    <color name="flora_tertiary">#C48B28</color>
+    <color name="flora_tertiary_container">#FDF0D5</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="flora_background">#F7F5F0</color>
+    <color name="flora_surface">#FFFFFF</color>
+    <color name="flora_surface_variant">#ECE8DF</color>
+    <color name="flora_outline">#D5CFC2</color>
+
+    <!-- Typography -->
+    <color name="flora_text_primary">#18241C</color>
+    <color name="flora_text_secondary">#526257</color>
+    <color name="flora_text_hint">#7A887E</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="flora_status_healthy_bg">#DCF2E4</color>
+    <color name="flora_status_healthy_text">#1E5E38</color>
+    <color name="flora_status_urgent_bg">#FDE4DC</color>
+    <color name="flora_status_urgent_text">#A93E23</color>
+    <color name="flora_favorite_gold">#D4931E</color>
+
+    <!-- Splash / Overlay -->
+    <color name="flora_hero_scrim">#9915291C</color>
+    <color name="flora_white">#FFFFFF</color>
+</resources>

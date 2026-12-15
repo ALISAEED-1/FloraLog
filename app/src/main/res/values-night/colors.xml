@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Botanical Conservatory Palette (Night Mode Alternative Resources) -->
+    <color name="flora_primary">#8FD4A4</color>
+    <color name="flora_primary_dark">#152E1E</color>
+    <color name="flora_on_primary">#0E2B1A</color>
+    <color name="flora_primary_container">#1F442D</color>
+    <color name="flora_on_primary_container">#D8EFE0</color>
+
+    <!-- Warm Terracotta Clay Secondary Accent (Night) -->
+    <color name="flora_secondary">#F2A488</color>
+    <color name="flora_on_secondary">#471B0B</color>
+    <color name="flora_secondary_container">#5C2C1B</color>
+    <color name="flora_on_secondary_container">#FCE2D8</color>
+
+    <!-- Golden Sunlight Tertiary Accent (Night) -->
+    <color name="flora_tertiary">#E9B95C</color>
+    <color name="flora_tertiary_container">#4A3611</color>
+
+    <!-- Surfaces & Backgrounds (Deep Conservatory Night) -->
+    <color name="flora_background">#111713</color>
+    <color name="flora_surface">#1B241E</color>
+    <color name="flora_surface_variant">#253129</color>
+    <color name="flora_outline">#36463B</color>
+
+    <!-- Typography (Night) -->
+    <color name="flora_text_primary">#ECF2EC</color>
+    <color name="flora_text_secondary">#A4B5A9</color>
+    <color name="flora_text_hint">#75877B</color>
+
+    <!-- Semantic Status Colors (Night) -->
+    <color name="flora_status_healthy_bg">#1E422C</color>
+    <color name="flora_status_healthy_text">#95DFB0</color>
+    <color name="flora_status_urgent_bg">#57261B</color>
+    <color name="flora_status_urgent_text">#F9A994</color>
+    <color name="flora_favorite_gold">#F0C15A</color>
+
+    <!-- Splash / Overlay -->
+    <color name="flora_hero_scrim">#B30E1812</color>
+    <color name="flora_white">#FFFFFF</color>
+</resources>

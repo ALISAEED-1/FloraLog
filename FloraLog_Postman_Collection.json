@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "FloraLog Botanical REST API Tests",
+    "description": "Postman Collection for Assignment 4 Web Services testing against Wikimedia Botanical Summary REST API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET Monstera Deliciosa Botanical Summary",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200 OK', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response contains plant title and extract', function () {",
+              "  const data = pm.response.json();",
+              "  pm.expect(data.title).to.eql('Monstera deliciosa');",
+              "  pm.expect(data.extract).to.be.a('string').and.not.empty;",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" },
+          { "key": "User-Agent", "value": "FloraLogPostmanTest/1.0" }
+        ],
+        "url": {
+          "raw": "https://en.wikipedia.org/api/rest_v1/page/summary/Monstera_deliciosa",
+          "protocol": "https",
+          "host": ["en", "wikipedia", "org"],
+          "path": ["api", "rest_v1", "page", "summary", "Monstera_deliciosa"]
+        }
+      }
+    },
+    {
+      "name": "GET Aloe Vera Botanical Summary",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200 OK', function () { pm.response.to.have.status(200); });",
+              "pm.test('Extract field present', function () { pm.expect(pm.response.json().extract).to.be.a('string'); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "https://en.wikipedia.org/api/rest_v1/page/summary/Aloe_vera",
+          "protocol": "https",
+          "host": ["en", "wikipedia", "org"],
+          "path": ["api", "rest_v1", "page", "summary", "Aloe_vera"]
+        }
+      }
+    },
+    {
+      "name": "GET Spathiphyllum (Peace Lily) Summary",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200 OK', function () { pm.response.to.have.status(200); });"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "https://en.wikipedia.org/api/rest_v1/page/summary/Spathiphyllum",
+          "protocol": "https",
+          "host": ["en", "wikipedia", "org"],
+          "path": ["api", "rest_v1", "page", "summary", "Spathiphyllum"]
+        }
+      }
+    }
+  ]
+}

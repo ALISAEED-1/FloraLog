@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_plant_water"
+        android:title="@string/action_water_now" />
+    <item
+        android:id="@+id/ctx_plant_edit"
+        android:title="@string/action_edit" />
+    <item
+        android:id="@+id/ctx_plant_delete"
+        android:title="@string/action_delete" />
+</menu>

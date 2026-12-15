@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_add_plant"
+        android:icon="@drawable/ic_add"
+        android:title="@string/menu_add_plant"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_send_alert"
+        android:icon="@drawable/ic_notifications"
+        android:title="@string/menu_send_alert"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_toggle_night"
+        android:icon="@drawable/ic_dark_mode"
+        android:title="@string/menu_toggle_theme"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="@string/menu_logout"
+        app:showAsAction="never" />
+</menu>
